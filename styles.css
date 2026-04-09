@@ -1,0 +1,42 @@
+body{
+    background-image: url(https://i.redd.it/v2n3knw0uzta1.jpg);
+    background-size: auto;
+    background-attachment: fixed;
+}
+header{
+    background-color: black;
+    display: flex;
+}
+.semi-container{
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 300px;
+}
+.main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 200px;
+}
+.in-n-out{
+    background-color: black;
+    width: 500px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    border-radius: 25px;
+}
+input{
+    padding: 2px;
+}
+h1{
+    color: white;
+    font-size: 50px;
+}
+#errorMsg{
+    color: red;
+    font-style: italic;
+}
